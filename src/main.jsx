@@ -1,6 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { BrowserRouter, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { MemoryRouter, BrowserRouter, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect } from 'react'
 import App from './App'
 import AboutPage from './pages/AboutPage'
@@ -28,9 +28,11 @@ function SpaRedirectHandler() {
   return null
 }
 
+const Router = window.location.protocol === 'file:' ? MemoryRouter : BrowserRouter
+
 function Layout() {
   return (
-    <BrowserRouter>
+    <Router>
       <SpaRedirectHandler />
       <ScrollToTop />
       <Navbar />
@@ -40,7 +42,7 @@ function Layout() {
       </Routes>
       <Contact />
       <BackToTop />
-    </BrowserRouter>
+    </Router>
   )
 }
 

@@ -1156,7 +1156,7 @@ a.mentor-card:hover { color: inherit; }
   padding: 1.1rem 0; border-bottom: 1px solid var(--border);
   text-decoration: none; color: inherit; transition: var(--transition);
 }
-.voice-row:first-child { border-top: 1px solid var(--border); }
+.voice-list > div:first-child .voice-row { border-top: 1px solid var(--border); }
 .voice-row:hover { padding-left: 0.5rem; color: inherit; }
 .voice-row-logo {
   width: 48px; height: 48px; min-width: 48px; border-radius: 12px; overflow: hidden;
@@ -1420,3 +1420,28 @@ a.mentor-card:hover { color: inherit; }
 .pub-card-img { overflow: hidden; }
 .pub-card-img img { width: 100%; display: block; }
 .pub-card-body { padding: 1.25rem 1.5rem; }
+
+#voice .split-layout + .split-layout { margin-top: 4rem; }
+.syndication { font-size: .85rem; margin: .5rem 0 1rem; }
+.syndication a { color: inherit; text-decoration: underline; }
+
+#voice .voice-row-logo {
+  width: 68px;
+  min-width: 68px;
+}
+#voice .voice-row-logo { background: white; }
+.voice-row-logo img[src$="women-lead.webp"] {
+  object-fit: cover;
+  object-position: center 15%;
+  padding: 0;
+}
+.voice-row-logo img[src$="forbes.webp"] { padding: 0; transform: scale(1.8); }
+
+.social-local { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.social-local a {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem;
+  padding: 1.25rem; border: 1px solid var(--border); border-radius: 18px;
+  color: inherit; text-decoration: none;
+}
+.social-local a:hover, .social-local a:focus-visible { border-color: var(--coral); }
+.social-local span { font-size: .875rem; color: var(--text-light); }

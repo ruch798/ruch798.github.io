@@ -48,6 +48,8 @@ export const academicRoles = [
 
 export const collaborations = [
   // Big Tech & Industry
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent · GHJ314', role: 'Workshop Speaker', date: 'December 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent · AIM325', role: 'Chalk Talk Speaker', date: 'December 2026', cat: 'Big Tech & Industry', standalone: true },
   { img: '/assets/img/Certi/google.jpg', title: "Google Cloud Next '25", role: 'Speaker', date: 'April 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Collaborations/gtc.png', title: 'NVIDIA GTC', role: 'Speaker', date: 'March 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Certi/google.jpg', title: "Women in AI Summit '24", role: 'Speaker', date: 'December 2024', link: 'https://www.youtube.com/watch?v=rRPZXRLK01E&list=PLgkMsfMtklx1E_qovAK10zpurakLo2xh0&index=12', cat: 'Big Tech & Industry' },
@@ -73,6 +75,8 @@ export const collaborations = [
   { img: '/assets/img/Collaborations/KaggleDays.png', title: 'Kaggle Days', role: 'Speaker', date: 'March 2022', cat: 'Conferences' },
   { img: '/assets/img/Collaborations/siggraph.png', title: 'ACM SIGGRAPH', role: 'Presenter', date: 'August 2021', cat: 'Conferences' },
   // Universities
+  { img: '/assets/img/Collaborations/ieee.png', title: 'IEEE IGDTUW', role: 'Invited Guest Speaker', date: 'November 2026', cat: 'Universities', standalone: true },
+  { initials: 'SJSU', title: 'San José State University', role: 'Guest Speaker', date: 'October 2026', cat: 'Universities', standalone: true },
   { img: '/assets/img/Collaborations/nyu.png', title: 'New York University', role: 'Guest Speaker', date: 'April 2026', cat: 'Universities' },
   { img: '/assets/img/Collaborations/berkeley.png', title: 'UC Berkeley', role: 'Guest Speaker', date: 'February 2026', cat: 'Universities' },
   { img: '/assets/img/Work Experience/cmu.png', title: 'Carnegie Mellon University', role: 'Guest Speaker', date: 'November 2025', cat: 'Universities' },
@@ -88,6 +92,8 @@ export const collaborations = [
   { img: '/assets/img/Collaborations/manipal.jpg', title: 'Manipal University', role: 'Guest Speaker', date: 'February 2021', cat: 'Universities' },
   { img: '/assets/img/Collaborations/Oxford.jpg', title: 'University of Oxford', role: 'Guest Speaker', date: 'January 2021', cat: 'Universities' },
   // Judging
+  { img: '/assets/img/Collaborations/berkeley.png', title: 'UC Berkeley Datathon for Social Good', role: 'Judge', date: 'November 2026', cat: 'Judging', standalone: true },
+  { img: '/assets/img/Work Experience/hp.png', title: 'HP Edge AI SJSUHack', role: 'Judge', date: 'September 2026', cat: 'Judging', standalone: true },
   { img: '/assets/img/Collaborations/bengaluru ai hack day.png', title: 'Bengaluru Hack AI Day', role: 'Judge', date: 'December 2025', cat: 'Judging' },
   { img: '/assets/img/Collaborations/mlh.png', title: 'Hack the Mountains', role: 'Judge', date: 'October 2023', cat: 'Judging' },
   { img: '/assets/img/Collaborations/acm.png', title: 'LOC Hackathon', role: 'Judge', date: 'March 2023', cat: 'Judging' },

@@ -13,8 +13,8 @@ function groupByCat(items) {
 function groupByOrg(items) {
   const map = {}
   items.forEach(item => {
-    const key = item.img
-    if (!map[key]) map[key] = { img: item.img, title: item.title, role: item.role, events: [] }
+    const key = item.standalone ? item.title : item.img
+    if (!map[key]) map[key] = { initials: item.initials, img: item.img, title: item.title, role: item.role, events: [] }
     map[key].events.push({ title: item.title, date: item.date, link: item.link, role: item.role })
   })
   return Object.values(map)
@@ -70,7 +70,7 @@ function SpeakingOrg({ org }) {
     <div className="speaking-card-item" onClick={() => !single && setOpen(!open)}
       style={{ cursor: single ? 'default' : 'pointer' }}>
       <div className="speaking-card-logo">
-        <img src={org.img} alt="" loading="lazy" />
+        {org.img ? <img src={org.img} alt="" loading="lazy" /> : <strong>{org.initials}</strong>}
       </div>
       <span className="speaking-card-role">{org.events[0].role}</span>
       <h4 className="speaking-card-title">{org.events[0].title}</h4>
