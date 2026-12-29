@@ -48,7 +48,7 @@ export const academicRoles = [
 
 export const collaborations = [
   // Big Tech & Industry
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', groupTitle: 'Amazon Web Services', topic: 'Fine-Tune Agents That Reason: Multi-Turn RL on SageMaker AI', role: 'Chalk Talk Speaker', date: 'November 2026', cat: 'Big Tech & Industry' },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', groupTitle: "AWS re:Invent '26", topic: 'Fine-Tune Agents That Reason: Multi-Turn RL on SageMaker AI', role: 'Chalk Talk Speaker', date: 'November 2026', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', topic: 'AWS AI League: Models, Tools, Strategy with SageMaker, Bedrock & AgentCore', role: 'Workshop Speaker', date: 'November 2026', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit New York City', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit Los Angeles', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry' },

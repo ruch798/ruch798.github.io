@@ -1480,3 +1480,14 @@ button.speaking-card-more { border: 0; cursor: pointer; }
 .speaking-talk div { color: var(--text-light); font-size: .8rem; }
 .speaking-talk p { margin: .3rem 0 0; line-height: 1.4; }
 .speaking-card-grid { align-items: start; }
+
+#projects .research-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.research-grid .profile-tile { flex-direction: column; }
+#projects .research-grid .profile-tile-img {
+  width: 100%; max-width: none; height: 170px; object-fit: contain;
+  background: #f7f6f4; padding: 14px; margin: 0;
+}
+.research-grid .profile-tile-desc { margin-bottom: 0; }
+@media (max-width: 980px) {
+  #projects .research-grid { grid-template-columns: 1fr; }
+}

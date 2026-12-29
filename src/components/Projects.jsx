@@ -75,13 +75,13 @@ export default function Projects() {
         </div>
 
         <h3>Research</h3>
-        <div className="profile-tiles">
-          <a className="profile-tile" href="http://www.ijirset.com/upload/2020/june/115_4_Source.PDF" target="_blank" rel="noopener noreferrer">
-            <img src="/assets/img/Extras/ijirset.jpg" alt="Research Paper" className="profile-tile-img" loading="lazy" />
+        <div className="profile-tiles research-grid">
+          <a className="profile-tile" href="https://arxiv.org/pdf/2511.02055" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/img/Extras/arxiv-2511.png" alt="" className="profile-tile-img" loading="lazy" />
             <div className="profile-tile-info">
-              <h4>Research Paper</h4>
-              <span>IJIRSET, June 2020</span>
-              <p className="profile-tile-desc">Published during undergrad at K.J. Somaiya College of Engineering. Focused on applying machine learning techniques to real-world engineering problems.</p>
+              <h4>Systems Research Paper</h4>
+              <span>arXiv (OpenMined &amp; NYU), November 2025</span>
+              <p className="profile-tile-desc"><em>Private Map-Secure Reduce: Infrastructure for Efficient AI Data Markets.</em> Co-authored with OpenMined and NYU researchers to formalize a decentralized, cryptographically enforced framework for AI data markets—validated across 80M+ LinkedIn and Dailymotion audit records and collaborative LLM ensembling.</p>
             </div>
           </a>
           <a className="profile-tile" href="https://www.christchurchcall.org/content/files/2024/11/Christchurch-Call-AI-Transparency-in-Practice-Report-October-2024-1.pdf" target="_blank" rel="noopener noreferrer">
@@ -90,6 +90,14 @@ export default function Projects() {
               <h4>Technical Report</h4>
               <span>Christchurch Call, October 2024</span>
               <p className="profile-tile-desc">AI Transparency in Practice report. Part of the Christchurch Call Initiative on Algorithmic Outcomes (CCIAO) with OpenMined, Microsoft, LinkedIn, and Dailymotion. Used privacy-enhancing technologies to enable independent auditing of social media recommendation algorithms.</p>
+            </div>
+          </a>
+          <a className="profile-tile" href="http://www.ijirset.com/upload/2020/june/115_4_Source.PDF" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/img/Extras/ijirset.jpg" alt="Research Paper" className="profile-tile-img" loading="lazy" />
+            <div className="profile-tile-info">
+              <h4>Research Paper</h4>
+              <span>IJIRSET, June 2020</span>
+              <p className="profile-tile-desc">Published during undergrad at K.J. Somaiya College of Engineering. Focused on applying machine learning techniques to real-world engineering problems.</p>
             </div>
           </a>
         </div>
