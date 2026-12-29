@@ -27,27 +27,6 @@ const articles = [
   },
 ]
 
-const posts = [
-  {
-    title: 'How Capital One associates built agentic AI skills in the AWS AI League',
-    source: 'Capital One',
-    img: '/assets/img/Work Experience/aws.png',
-    link: 'https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/',
-  },
-  {
-    title: 'From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League',
-    source: 'Cisco',
-    img: '/assets/img/Work Experience/aws.png',
-    link: 'https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league/',
-  },
-  {
-    title: 'From theory to delivery: How Atos upskilled 400 engineers in agentic AI',
-    source: 'Atos',
-    img: '/assets/img/Work Experience/aws.png',
-    link: 'https://aws.amazon.com/blogs/machine-learning/from-theory-to-delivery-how-atos-upskilled-400-engineers-in-agentic-ai/',
-  },
-]
-
 function PublicationList({ title, items }) {
   return (
     <div className="split-layout">
@@ -88,7 +67,6 @@ export default function Voice() {
     <section id="voice" className="sec sec-cream route">
       <div className="wrap">
         <PublicationList title="Media & Press" items={articles} />
-        <PublicationList title="AWS Machine Learning Blogs" items={posts} />
       </div>
     </section>
   )

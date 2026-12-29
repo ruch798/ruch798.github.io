@@ -1330,6 +1330,7 @@ a.mentor-card:hover { color: inherit; }
   letter-spacing: 0.06em; color: var(--coral); background: rgba(254,122,120,0.1);
   padding: 2px 10px; border-radius: 50px; margin-bottom: 0.5rem;
 }
+.speaking-card-logo img[src$="/sjsu.png"] { width: 72%; max-width: 290px; max-height: none; }
 .speaking-card-date { font-size: 0.8rem; color: var(--text-light); display: block; }
 .speaking-card-more {
   display: inline-block; margin-top: 0.75rem; font-size: 0.75rem; font-weight: 700;
@@ -1421,7 +1422,6 @@ a.mentor-card:hover { color: inherit; }
 .pub-card-img img { width: 100%; display: block; }
 .pub-card-body { padding: 1.25rem 1.5rem; }
 
-#voice .split-layout + .split-layout { margin-top: 4rem; }
 .syndication { font-size: .85rem; margin: .5rem 0 1rem; }
 .syndication a { color: inherit; text-decoration: underline; }
 
@@ -1445,3 +1445,32 @@ a.mentor-card:hover { color: inherit; }
 }
 .social-local a:hover, .social-local a:focus-visible { border-color: var(--coral); }
 .social-local span { font-size: .875rem; color: var(--text-light); }
+
+#projects h3 { font-size: 1.4rem; font-weight: 700; margin: 2.5rem 0 1rem; }
+.writing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.writing-post {
+  display: flex; flex-direction: column; gap: 1rem; padding: 1.4rem;
+  border: 1px solid var(--border); border-radius: 24px; color: var(--text);
+}
+.writing-post:hover, .writing-post:focus-visible { color: var(--text); border-color: var(--coral); }
+.writing-byline { display: flex; align-items: center; gap: .6rem; color: var(--text-light); font-size: .83rem; }
+.writing-byline img { width: 46px; height: 38px; object-fit: contain; background: white; border-radius: 8px; }
+.writing-byline span:last-child { margin-left: auto; font-size: 1.15rem; }
+.writing-post h4 { font-size: 1.1rem; line-height: 1.38; font-weight: 600; margin: 0; }
+.writing-company { margin-top: auto; font-size: .88rem; color: var(--text-light); }
+#projects .profile-tile-img { width: 35%; min-width: 0; }
+#projects .profile-tile-info { min-width: 0; }
+#projects .profile-tile-stats { gap: 1rem; flex-wrap: wrap; }
+@media (max-width: 1050px) {
+  #projects .profile-tiles, .writing-grid { grid-template-columns: 1fr; }
+  #projects .profile-tile { min-height: 0; }
+  #projects .profile-tile-img { max-width: 210px; }
+}
+@media (max-width: 700px) {
+  #projects { padding: 3rem 0; margin-inline: .5rem; }
+  #projects .wrap { padding: 0 1rem; }
+  #projects .heading-lg { font-size: 2rem; }
+  #projects .profile-tile { flex-direction: column; }
+  #projects .profile-tile-img { width: 100%; max-width: none; height: 135px; margin-top: 1rem; }
+  #projects .profile-tile-info, .writing-post { padding: 1.1rem; }
+}

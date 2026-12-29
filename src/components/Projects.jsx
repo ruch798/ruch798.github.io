@@ -1,3 +1,24 @@
+const posts = [
+  {
+    title: 'How Capital One associates built agentic AI skills in the AWS AI League',
+    source: 'Capital One',
+    img: '/assets/img/Work Experience/aws.png',
+    link: 'https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/',
+  },
+  {
+    title: 'From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League',
+    source: 'Cisco',
+    img: '/assets/img/Work Experience/aws.png',
+    link: 'https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league/',
+  },
+  {
+    title: 'From theory to delivery: How Atos upskilled 400 engineers in agentic AI',
+    source: 'Atos',
+    img: '/assets/img/Work Experience/aws.png',
+    link: 'https://aws.amazon.com/blogs/machine-learning/from-theory-to-delivery-how-atos-upskilled-400-engineers-in-agentic-ai/',
+  },
+]
+
 export default function Projects() {
   return (
     <section id="projects" className="sec route">
@@ -9,6 +30,7 @@ export default function Projects() {
           </p>
         </div>
 
+        <h3>Projects</h3>
         <div className="profile-tiles">
           <a className="profile-tile" href="https://www.kaggle.com/ruchi798" target="_blank" rel="noopener noreferrer">
             <img src="/assets/img/kaggle profile.jpg" alt="Kaggle" className="profile-tile-img" loading="lazy" />
@@ -37,7 +59,23 @@ export default function Projects() {
           </a>
         </div>
 
-        <div className="profile-tiles" style={{ marginTop: '1.25rem' }}>
+        <h3>Technical Writing</h3>
+        <div className="writing-grid">
+          {posts.map(post => (
+            <a className="writing-post" key={post.link} href={post.link} target="_blank" rel="noopener noreferrer">
+              <div className="writing-byline">
+                <img src={post.img} alt="" />
+                <span>AWS Machine Learning Blog</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+              <h4>{post.title}</h4>
+              <span className="writing-company">{post.source}</span>
+            </a>
+          ))}
+        </div>
+
+        <h3>Research</h3>
+        <div className="profile-tiles">
           <a className="profile-tile" href="http://www.ijirset.com/upload/2020/june/115_4_Source.PDF" target="_blank" rel="noopener noreferrer">
             <img src="/assets/img/Extras/ijirset.jpg" alt="Research Paper" className="profile-tile-img" loading="lazy" />
             <div className="profile-tile-info">

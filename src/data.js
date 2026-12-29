@@ -48,8 +48,10 @@ export const academicRoles = [
 
 export const collaborations = [
   // Big Tech & Industry
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent · GHJ314', role: 'Workshop Speaker', date: 'December 2026', cat: 'Big Tech & Industry', standalone: true },
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent · AIM325', role: 'Chalk Talk Speaker', date: 'December 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', combinedRole: 'Workshop & Chalk Talk Speaker', topic: 'Fine-Tune Agents That Reason: Multi-Turn RL on SageMaker AI', role: 'Chalk Talk Speaker', date: 'November 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', topic: 'AWS AI League: Models, Tools, Strategy with SageMaker, Bedrock & AgentCore', role: 'Workshop Speaker', date: 'November 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit New York City', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit Los Angeles', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry', standalone: true },
   { img: '/assets/img/Certi/google.jpg', title: "Google Cloud Next '25", role: 'Speaker', date: 'April 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Collaborations/gtc.png', title: 'NVIDIA GTC', role: 'Speaker', date: 'March 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Certi/google.jpg', title: "Women in AI Summit '24", role: 'Speaker', date: 'December 2024', link: 'https://www.youtube.com/watch?v=rRPZXRLK01E&list=PLgkMsfMtklx1E_qovAK10zpurakLo2xh0&index=12', cat: 'Big Tech & Industry' },
@@ -75,8 +77,8 @@ export const collaborations = [
   { img: '/assets/img/Collaborations/KaggleDays.png', title: 'Kaggle Days', role: 'Speaker', date: 'March 2022', cat: 'Conferences' },
   { img: '/assets/img/Collaborations/siggraph.png', title: 'ACM SIGGRAPH', role: 'Presenter', date: 'August 2021', cat: 'Conferences' },
   // Universities
-  { img: '/assets/img/Collaborations/ieee.png', title: 'IEEE IGDTUW', role: 'Invited Guest Speaker', date: 'November 2026', cat: 'Universities', standalone: true },
-  { initials: 'SJSU', title: 'San José State University', role: 'Guest Speaker', date: 'October 2026', cat: 'Universities', standalone: true },
+  { img: '/assets/img/Collaborations/ieee.png', title: 'IEEE IGDTUW', role: 'Guest Speaker', date: 'November 2026', cat: 'Universities', standalone: true },
+  { img: '/assets/img/Collaborations/sjsu.png', title: 'San José State University', role: 'Guest Speaker', date: 'October 2026', cat: 'Universities', standalone: true },
   { img: '/assets/img/Collaborations/nyu.png', title: 'New York University', role: 'Guest Speaker', date: 'April 2026', cat: 'Universities' },
   { img: '/assets/img/Collaborations/berkeley.png', title: 'UC Berkeley', role: 'Guest Speaker', date: 'February 2026', cat: 'Universities' },
   { img: '/assets/img/Work Experience/cmu.png', title: 'Carnegie Mellon University', role: 'Guest Speaker', date: 'November 2025', cat: 'Universities' },

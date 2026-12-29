@@ -14,7 +14,7 @@ function groupByOrg(items) {
   const map = {}
   items.forEach(item => {
     const key = item.standalone ? item.title : item.img
-    if (!map[key]) map[key] = { initials: item.initials, img: item.img, title: item.title, role: item.role, events: [] }
+    if (!map[key]) map[key] = { combinedRole: item.combinedRole, img: item.img, title: item.title, role: item.role, events: [] }
     map[key].events.push({ title: item.title, date: item.date, link: item.link, role: item.role })
   })
   return Object.values(map)
@@ -53,8 +53,8 @@ export default function SpeakingGrid({ id, title, items, sectionClass = '' }) {
           ))}
         </div>
         <div className="speaking-card-grid">
-          {orgs.map((org, i) => (
-            <SpeakingOrg org={org} key={i} />
+          {orgs.map((org) => (
+            <SpeakingOrg org={org} key={activeGroup + org.title} />
           ))}
         </div>
       </div>
@@ -64,15 +64,15 @@ export default function SpeakingGrid({ id, title, items, sectionClass = '' }) {
 
 function SpeakingOrg({ org }) {
   const [open, setOpen] = useState(false)
-  const single = org.events.length === 1
+  const single = org.events.length === 1 || Boolean(org.combinedRole)
 
   return (
     <div className="speaking-card-item" onClick={() => !single && setOpen(!open)}
       style={{ cursor: single ? 'default' : 'pointer' }}>
       <div className="speaking-card-logo">
-        {org.img ? <img src={org.img} alt="" loading="lazy" /> : <strong>{org.initials}</strong>}
+        <img src={org.img} alt="" loading="lazy" />
       </div>
-      <span className="speaking-card-role">{org.events[0].role}</span>
+      <span className="speaking-card-role">{org.combinedRole || org.events[0].role}</span>
       <h4 className="speaking-card-title">{org.events[0].title}</h4>
       <span className="speaking-card-date">{org.events[0].date}</span>
       {!single && (

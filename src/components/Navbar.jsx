@@ -82,9 +82,9 @@ export default function Navbar() {
               <a className="nav-link dropdown-toggle" href="#" onClick={e => toggleDd('port', e)}
                 role="button" aria-expanded={openDd === 'port'}>Portfolio</a>
               <div className={`dropdown-menu ${openDd === 'port' ? 'show' : ''}`}>
-                <a className="dropdown-item" href="#voice" onClick={e => go(e, '#voice')}>Media &amp; Blogs</a>
+                <a className="dropdown-item" href="#voice" onClick={e => go(e, '#voice')}>Media &amp; Press</a>
+                <a className="dropdown-item" href="#projects" onClick={e => go(e, '#projects')}>Projects &amp; Publications</a>
                 <a className="dropdown-item" href="#social" onClick={e => go(e, '#social')}>On Social</a>
-                <a className="dropdown-item" href="#projects" onClick={e => go(e, '#projects')}>Projects</a>
               </div>
             </li>
 
