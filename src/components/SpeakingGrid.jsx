@@ -14,8 +14,8 @@ function groupByOrg(items) {
   const map = {}
   items.forEach(item => {
     const key = item.standalone ? item.title : item.img
-    if (!map[key]) map[key] = { combinedRole: item.combinedRole, img: item.img, title: item.title, role: item.role, events: [] }
-    map[key].events.push({ title: item.title, date: item.date, link: item.link, role: item.role })
+    if (!map[key]) map[key] = { groupTitle: item.groupTitle, img: item.img, title: item.title, role: item.role, events: [] }
+    map[key].events.push(item)
   })
   return Object.values(map)
 }
@@ -64,7 +64,9 @@ export default function SpeakingGrid({ id, title, items, sectionClass = '' }) {
 
 function SpeakingOrg({ org }) {
   const [open, setOpen] = useState(false)
-  const single = org.events.length === 1 || Boolean(org.combinedRole)
+  const single = org.events.length === 1
+  const entries = org.groupTitle ? org.events : org.events.slice(1)
+  const label = org.groupTitle ? `${entries.length} talks` : `+${entries.length} more`
 
   return (
     <div className="speaking-card-item" onClick={() => !single && setOpen(!open)}
@@ -72,13 +74,13 @@ function SpeakingOrg({ org }) {
       <div className="speaking-card-logo">
         <img src={org.img} alt="" loading="lazy" />
       </div>
-      <span className="speaking-card-role">{org.combinedRole || org.events[0].role}</span>
-      <h4 className="speaking-card-title">{org.events[0].title}</h4>
+      <span className="speaking-card-role">{org.groupTitle ? 'Speaker' : org.events[0].role}</span>
+      <h4 className="speaking-card-title">{org.groupTitle || org.events[0].title}</h4>
       <span className="speaking-card-date">{org.events[0].date}</span>
       {!single && (
-        <span className="speaking-card-more">
-          {open ? '− less' : `+${org.events.length - 1} more`}
-        </span>
+        <button type="button" className="speaking-card-more" aria-expanded={open}>
+          {open ? '− less' : label}
+        </button>
       )}
       {single && org.events[0].link && (
         <a href={org.events[0].link} target="_blank" rel="noopener noreferrer"
@@ -86,8 +88,14 @@ function SpeakingOrg({ org }) {
       )}
       {open && !single && (
         <div className="speaking-card-expand">
-          {org.events.slice(1).map((ev, j) => (
-            <div className="speaking-card-sub" key={j}>
+          {entries.map((ev, j) => (
+            ev.topic ? (
+              <div className="speaking-talk" key={j}>
+                <strong>{ev.title}</strong>
+                <div>{ev.role.replace(/ Speaker$/, '')} · {ev.date}</div>
+                <p>{ev.topic}</p>
+              </div>
+            ) : <div className="speaking-card-sub" key={j}>
               <span>{ev.role} · {ev.title}</span>
               <span className="speaking-card-sub-date">{ev.date}</span>
             </div>

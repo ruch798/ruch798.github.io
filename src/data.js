@@ -48,10 +48,10 @@ export const academicRoles = [
 
 export const collaborations = [
   // Big Tech & Industry
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', combinedRole: 'Workshop & Chalk Talk Speaker', topic: 'Fine-Tune Agents That Reason: Multi-Turn RL on SageMaker AI', role: 'Chalk Talk Speaker', date: 'November 2026', cat: 'Big Tech & Industry', standalone: true },
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', topic: 'AWS AI League: Models, Tools, Strategy with SageMaker, Bedrock & AgentCore', role: 'Workshop Speaker', date: 'November 2026', cat: 'Big Tech & Industry', standalone: true },
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit New York City', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry', standalone: true },
-  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit Los Angeles', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry', standalone: true },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', groupTitle: 'Amazon Web Services', topic: 'Fine-Tune Agents That Reason: Multi-Turn RL on SageMaker AI', role: 'Chalk Talk Speaker', date: 'November 2026', cat: 'Big Tech & Industry' },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS re:Invent', topic: 'AWS AI League: Models, Tools, Strategy with SageMaker, Bedrock & AgentCore', role: 'Workshop Speaker', date: 'November 2026', cat: 'Big Tech & Industry' },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit New York City', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry' },
+  { img: '/assets/img/Work Experience/aws.png', title: 'AWS Summit Los Angeles', topic: 'Agentic Model Customization with Amazon SageMaker AI agentic skills', role: 'Builder Session Speaker', date: 'June 2026', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Certi/google.jpg', title: "Google Cloud Next '25", role: 'Speaker', date: 'April 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Collaborations/gtc.png', title: 'NVIDIA GTC', role: 'Speaker', date: 'March 2025', cat: 'Big Tech & Industry' },
   { img: '/assets/img/Certi/google.jpg', title: "Women in AI Summit '24", role: 'Speaker', date: 'December 2024', link: 'https://www.youtube.com/watch?v=rRPZXRLK01E&list=PLgkMsfMtklx1E_qovAK10zpurakLo2xh0&index=12', cat: 'Big Tech & Industry' },

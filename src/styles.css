@@ -1474,3 +1474,9 @@ a.mentor-card:hover { color: inherit; }
   #projects .profile-tile-img { width: 100%; max-width: none; height: 135px; margin-top: 1rem; }
   #projects .profile-tile-info, .writing-post { padding: 1.1rem; }
 }
+
+button.speaking-card-more { border: 0; cursor: pointer; }
+.speaking-talk { text-align: left; padding: .85rem 0; border-top: 1px solid var(--border); font-size: .9rem; }
+.speaking-talk div { color: var(--text-light); font-size: .8rem; }
+.speaking-talk p { margin: .3rem 0 0; line-height: 1.4; }
+.speaking-card-grid { align-items: start; }
