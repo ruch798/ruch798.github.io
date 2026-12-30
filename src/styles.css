@@ -1491,3 +1491,13 @@ button.speaking-card-more { border: 0; cursor: pointer; }
 @media (max-width: 980px) {
   #projects .research-grid { grid-template-columns: 1fr; }
 }
+
+#kaggle-medals { scroll-margin-top: 6rem; }
+.medal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.medal-card { padding: .85rem; border: 1px solid var(--border); border-radius: 20px; color: var(--text); }
+.medal-card:is(:hover,:focus-visible) { border-color: var(--coral); color: var(--text); }
+.medal-card img { width: 100%; height: auto; border-radius: 8px; }
+.medal-card strong { display: flex; justify-content: space-between; margin: .9rem .2rem .3rem; font-size: 1rem; }
+.medal-card h4 { margin: 0 .2rem .35rem; font-size: .92rem; line-height: 1.4; color: var(--text-mid); font-weight: 500; }
+@media (max-width: 1040px) { .medal-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 540px) { .medal-grid { grid-template-columns: 1fr; } }

@@ -1,3 +1,10 @@
+const medals = [
+  { slug: 'bms-molecular-translation', title: 'Bristol-Myers Squibb – Molecular Translation', result: 'Gold · 10th place' },
+  { slug: 'shopee-product-matching', title: 'Shopee – Price Match Guarantee', result: 'Silver · 73rd place' },
+  { slug: 'stanford-covid-vaccine', title: 'OpenVaccine: COVID-19 mRNA Vaccine Degradation Prediction', result: 'Bronze · 84th place' },
+  { slug: 'commonlitreadabilityprize', title: 'CommonLit Readability Prize', result: 'Bronze · 246th place' },
+]
+
 const posts = [
   {
     title: 'How Capital One associates built agentic AI skills in the AWS AI League',
@@ -57,6 +64,18 @@ export default function Projects() {
               </div>
             </div>
           </a>
+        </div>
+
+        <h3 id="kaggle-medals">Kaggle Competition Medals</h3>
+        <div className="medal-grid">
+          {medals.map(({ slug, title, result }) => (
+            <a className="medal-card" key={slug} target="_blank" rel="noopener noreferrer"
+              href={`https://www.kaggle.com/certification/competitions/ruchi798/${slug}`}>
+              <img src={`/assets/img/kaggle-medals/${slug}.png`} alt="" width="4800" height="2960" loading="lazy" />
+              <strong>{result}<span aria-hidden="true">↗</span></strong>
+              <h4>{title}</h4>
+            </a>
+          ))}
         </div>
 
         <h3>Technical Writing</h3>
